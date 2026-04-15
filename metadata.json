@@ -1,0 +1,6 @@
+{
+  "name": "Quiz Practice System",
+  "description": "A web-based multiple-choice practice system for students, migrating from Google Apps Script to a modern React/Node.js stack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
